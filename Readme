@@ -1,0 +1,40 @@
+#  Data Visualization 
+
+#Overview
+
+This project focuses on Data Visualization. It uses Python libraries to explore and visualize passenger information, survival patterns, and relationships between variables.
+
+# Objectives
+
+- Visualize important patterns in the dataset.
+- Analyze passenger survival based on gender and class.
+- Understand the distribution of age and fare values.
+- Identify relationships among numerical features using a heatmap.
+
+# Tools & Libraries
+
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+
+# Visualizations Included
+
+- Survival Count Plot
+- Survival by Gender
+- Passenger Class Distribution
+- Age Distribution Histogram
+- Fare Distribution Histogram
+- Correlation Heatmap
+- Survival Percentage Pie Chart
+
+# Key Insights
+
+- Female passengers had a higher survival rate than male passengers.
+- Most passengers travelled in Third Class.
+- Most passengers were between 20–40 years old.
+- Lower fare values were more common among passengers.
+- Numerical relationships were identified using a correlation heatmap.
+
+# Author
+Gunjan Verma
